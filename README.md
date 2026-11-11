@@ -1,4 +1,4 @@
-<a href="https://eilyatech.com">
+<a href="https://mohsen.eilyatech.com/">
   <img src="assets/banner.png" alt="Mohsen Abd Elkareem — Founder & CEO, EilyaTech" width="100%">
 </a>
 
@@ -9,18 +9,18 @@
 </p>
 
 <p align="center">
+  <a href="https://mohsen.eilyatech.com/"><img src="https://img.shields.io/badge/Website-mohsen.eilyatech.com-302820?style=for-the-badge&labelColor=B94F35&logo=googlechrome&logoColor=F1EDE3" alt="Personal Website"></a>
   <a href="https://eilyatech.com"><img src="https://img.shields.io/badge/EilyaTech-eilyatech.com-302820?style=for-the-badge&labelColor=B94F35&logoColor=F1EDE3" alt="EilyaTech"></a>
-  <a href="https://www.linkedin.com/in/mohsen-abd-elkareem/"><img src="https://img.shields.io/badge/LinkedIn-Connect-302820?style=for-the-badge&logo=linkedin&logoColor=F1EDE3" alt="LinkedIn"></a>
-  <a href="https://www.youtube.com/@mohsen.abd.elkareem"><img src="https://img.shields.io/badge/YouTube-Programming%20Bebasata-302820?style=for-the-badge&logo=youtube&logoColor=F1EDE3" alt="YouTube"></a>
+  <a href="https://www.linkedin.com/in/mohsenabdlkarem/"><img src="https://img.shields.io/badge/LinkedIn-Connect-302820?style=for-the-badge&logo=linkedin&logoColor=F1EDE3" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@mohsenabdlkarem"><img src="https://img.shields.io/badge/YouTube-Programming%20Bebasata-302820?style=for-the-badge&logo=youtube&logoColor=F1EDE3" alt="YouTube"></a>
   <a href="mailto:mohsen@eilyatech.com"><img src="https://img.shields.io/badge/Email-mohsen%40eilyatech.com-302820?style=for-the-badge&logo=maildotru&logoColor=F1EDE3" alt="Email"></a>
-  <a href="https://linktr.ee/MohsenAbdElkareem"><img src="https://img.shields.io/badge/All%20links-Linktree-302820?style=for-the-badge&logo=linktree&logoColor=F1EDE3" alt="Linktree"></a>
 </p>
 
 ---
 
 ### About
 
-I build **applied AI products for Arabic-speaking creators and businesses** at EilyaTech, in
+I build **applied AI products for creators and businesses** at EilyaTech, in
 Alexandria, Egypt. Before founding it, I spent 10+ years as a **Senior Mobile Engineer and Mobile
 Team Lead**. I shipped production apps in Kotlin, Jetpack Compose, Flutter and Kotlin
 Multiplatform, designed complex HMI-style UI systems, and led teams that ship reliably.
@@ -29,9 +29,9 @@ Multiplatform, designed complex HMI-style UI systems, and led teams that ship re
 
 | | Product | What it does |
 |---|---|---|
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/eilyatech-dark.svg"><img src="assets/eilyatech.svg" alt="EilyaTech" height="32"></picture> | **[EilyaTech](https://eilyatech.com)** | The company: applied AI for Arabic creators and businesses |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/eilya-studio-dark.svg"><img src="assets/eilya-studio.svg" alt="Eilya Studio" height="32"></picture> | **Eilya Studio** | An Arabic-first AI content studio: from an idea to a published short video in your own dialect, from one phone |
-| <img src="assets/eilya-flow.svg" alt="Eilya Flow" height="32"> | **Eilya Flow** | Customer engagement and workflows: WhatsApp and Facebook leads become automated conversations, broadcasts and one shared inbox |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/eilyatech-dark.svg"><img src="assets/eilyatech.svg" alt="EilyaTech" height="32"></picture> | **[EilyaTech](https://eilyatech.com)** | The company: applied AI products for creators and businesses |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/eilya-studio-dark.svg"><img src="assets/eilya-studio.svg" alt="Eilya Studio" height="32"></picture> | **Eilya Studio** | An AI-assisted workspace for content planning, production, review and publishing workflows. In development. |
+| <img src="assets/eilya-flow.svg" alt="Eilya Flow" height="32"> | **Eilya Flow** | Customer conversations, follow-ups and team workflows in one organized workspace. In development. |
 
 ### Expertise
 
@@ -50,13 +50,14 @@ Multiplatform, designed complex HMI-style UI systems, and led teams that ship re
 
 ### Teaching
 
-I explain programming in plain Arabic on **[Programming Bebasata](https://www.youtube.com/@mohsen.abd.elkareem)**:
+I explain programming in plain Arabic on **[Programming Bebasata](https://www.youtube.com/@mohsenabdlkarem)**:
 practical Android, Kotlin, Flutter and mobile-architecture tutorials for developers who want to
 build better apps.
 
 ### Let's talk
 
 Partnerships, investment, or building something together:
-**[mohsen@eilyatech.com](mailto:mohsen@eilyatech.com)** · **[eilyatech.com](https://eilyatech.com)**
+
+**[mohsen@eilyatech.com](mailto:mohsen@eilyatech.com)** · **[Personal Website](https://mohsen.eilyatech.com/)** · **[EilyaTech](https://eilyatech.com)**
 
 <p align="center"><sub><b>Create. Connect. Move.</b></sub></p>
